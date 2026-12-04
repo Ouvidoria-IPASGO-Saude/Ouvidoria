@@ -361,7 +361,7 @@
 
       <div class="topbar-right">
         <div class="header-meta">
-          <strong id="reportPeriodLabel">Período de Referência: 27 A 4</strong>
+          <strong id="reportPeriodLabel">Período de Referência: 27 A 4 FINAL 100</strong>
           <span id="reportGeneratedAt">Atualizado automaticamente</span>
         </div>
         <div class="logo-wrapper" title="IPASGO Saúde">
@@ -391,7 +391,7 @@
 
       <div class="file-status">
         <span class="status-dot"></span>
-        <span id="fileStatusText">Base carregada: <strong>27 A 4....xlsx</strong> (268 demandas consolidadas)</span>
+        <span id="fileStatusText">Base carregada: <strong>27 A 4 FINAL 100.xlsx</strong> (260 demandas consolidadas)</span>
       </div>
     </section>
 
@@ -403,7 +403,7 @@
       <div class="instructions-grid">
         <div class="instruction-item">
           <strong>1. Importar Arquivo Excel (.xlsx)</strong>
-          Clique em <em>"Importar Planilha (.xlsx)"</em> e selecione o arquivo (ex.: <code>27 A 4....xlsx</code>). O painel lê a aba correspondente (ou a primeira aba) e normaliza espaços, acentos e variações de grafia automaticamente.
+          Clique em <em>"Importar Planilha (.xlsx)"</em> e selecione o arquivo (ex.: <code>27 A 4 FINAL 100.xlsx</code>). O painel lê a aba correspondente (ou a primeira aba) e normaliza espaços, acentos e variações de grafia automaticamente.
         </div>
         <div class="instruction-item">
           <strong>2. Visualizar Indicadores e Gráficos</strong>
@@ -535,19 +535,23 @@
       Chart.register(ChartDataLabels);
     }
 
-    // Base atualizada: "27 A 4....xlsx" — 268 demandas (coluna A-C)
+    // Base atualizada: "27 A 4 FINAL 100.xlsx" — 260 demandas (coluna A-C)
     const DEFAULT_RAW_ROWS = [
+      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
+      {"a":"CODIN","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"REANÁLISE","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"RECLAMAÇÃO NEGATIVA DE EXAME","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"SOLICITAÇÃO DE EXTRAT0","p":"Dentro do prazo","t":null},
       {"a":"COGAT","s":"REEMBOLSO DE DESPESA MÉDICA","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COARR","s":"MENSALIDADE IPASGO SAÚDE","p":"Dentro do prazo","t":null},
       {"a":"COPRE","s":"EXAMES COMPLEMENTARES","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"CONEG","s":"CADASTRO DE BENEFICIÁRIO","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"COPARTICIPAÇÃO IPASGO SAÚDE","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COGAT","s":"ATENDIMENTO NEGADO","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
@@ -558,28 +562,24 @@
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"CODIN","s":"AGENDAMENTO DE CONSULTA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
+      {"a":"COPRE","s":"CARTÃO IPASGO SAÚDE","p":"Dentro do prazo","t":null},
+      {"a":"CODIN","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COPRE","s":"CADASTRO DE BENEFICIÁRIO","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COPRE","s":"CARTÃO IPASGO SAÚDE","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA ODONTOLOGIA","p":"Dentro do prazo","t":null},
       {"a":"COGAT, COARA","s":"REEMBOLSO DE DESPESA MÉDICA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
+      {"a":"COARR","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
       {"a":"COPRE","s":"EXAMES COMPLEMENTARES","p":"Dentro do prazo","t":null},
+      {"a":"COARR","s":"MENSALIDADE IPASGO SAÚDE","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
+      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARR, GEFAC","s":"FATURAMENTO PRESTADOR","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"CAERP","s":"TELECONSULTA ONLINE","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COARR","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
-      {"a":"CODIN","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
-      {"a":"CODIN","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"REANÁLISE","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
-      {"a":"COARA","s":"RECLAMAÇÃO","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"SOLICITAÇÃO DE DESBLOQUEIO","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"SOLICITAÇÃO DE AUTORIZAÇÃO DE EXAMES","p":"Dentro do prazo","t":null},
       {"a":"COATE","s":"SOLICITAÇÃO DE FISIOTERAPIA","p":"Dentro do prazo","t":null},
@@ -677,7 +677,7 @@
       {"a":"COGAT","s":"AGENDAMENTO DE PROCEDIMENTO","p":"Dentro do prazo","t":null},
       {"a":"COGAT","s":"REEMBOLSO DE DESPESA MÉDICA","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"BLOQUEIO DE USUÁRIO","p":"Dentro do prazo","t":null},
-      {"a":"COPES","s":"PROGRAMAS ESPECIAIS DE ASSISTÊNCIA","p":"Não informado","t":null},
+      {"a":"COPES","s":"PROGRAMAS ESPECIAIS DE ASSISTÊNCIA","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"MENSALIDADE IPASGO SAÚDE","p":"Dentro do prazo","t":null},
       {"a":"COPES","s":"PROGRAMAS ESPECIAIS DE ASSISTÊNCIA","p":"Dentro do prazo","t":null},
       {"a":"CODIN","s":"AGENDAMENTO DE CONSULTA","p":"Dentro do prazo","t":null},
@@ -687,14 +687,14 @@
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COPES","s":"PROGRAMAS ESPECIAIS DE ASSISTÊNCIA","p":"Não informado","t":null},
+      {"a":"COPES","s":"PROGRAMAS ESPECIAIS DE ASSISTÊNCIA","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"BLOQUEIO DE USUÁRIO","p":"Dentro do prazo","t":null},
       {"a":"CODIN","s":"AGENDAMENTO DE CONSULTA","p":"Dentro do prazo","t":null},
       {"a":"CODIN","s":"AGENDAMENTO DE CONSULTA","p":"Dentro do prazo","t":null},
-      {"a":"COGAT","s":"MENSALIDADE IPASGO SAÚDE","p":"Não informado","t":null},
+      {"a":"COGAT","s":"MENSALIDADE IPASGO SAÚDE","p":"Dentro do prazo","t":null},
       {"a":"CAERP, ICLIN","s":"QUALIDADE DO SERVIÇO PRESTADO","p":"Dentro do prazo","t":null},
       {"a":"COGAT","s":"COBRANÇA DE VALORES","p":"Dentro do prazo","t":null},
-      {"a":"COARR","s":"EXAMES COMPLEMENTARES","p":"Não informado","t":null},
+      {"a":"COARR","s":"EXAMES COMPLEMENTARES","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
       {"a":"CODIN","s":"AGENDAMENTO DE CONSULTA","p":"Dentro do prazo","t":null},
@@ -826,51 +826,51 @@
       {"a":"COARR","s":"RECLAMAÇÃO DE COBRANÇAS","p":"Dentro do prazo","t":null}
     ];
 
-    // Dados de atrasos: "27 A 4....xlsx" — 43 registros (coluna F-G)
+    // Dados de atrasos: "27 A 4 FINAL 100.xlsx" — 43 registros (coluna F-G)
     const ATRASOS_DATA = [
-      { area: "COGAT - SUPORTE", prazo: "59d 22h 55min" },
-      { area: "COGAT - SUPORTE", prazo: "59d 3h 21min" },
-      { area: "COGAT - SUPORTE", prazo: "58d 4h 22min" },
-      { area: "GEFAC", prazo: "57d 6h 22min" },
-      { area: "GECOF", prazo: "49d 22h 20min" },
-      { area: "COGAT - SUPORTE", prazo: "30d 5h 59min" },
-      { area: "COGAT - SUPORTE", prazo: "29d 22h 23min" },
-      { area: "COGAT - SUPORTE", prazo: "25d 1h 48min" },
-      { area: "COGAT - SUPORTE", prazo: "24d 6h 43min" },
-      { area: "COGAT - SUPORTE", prazo: "23d 23h 58min" },
-      { area: "GECOF", prazo: "22d 4h 25min" },
-      { area: "COGAT - SUPORTE", prazo: "21d 22h 52min" },
-      { area: "COGAT - SUPORTE", prazo: "21d 3h 52min" },
-      { area: "COGAT - SUPORTE", prazo: "20d 23h 56min" },
-      { area: "COGAT - SUPORTE", prazo: "20d 23h 51min" },
-      { area: "COGAT - SUPORTE", prazo: "18d 0h 52min" },
-      { area: "COGAT - SUPORTE", prazo: "17d 22h 40min" },
-      { area: "COGAT - SUPORTE", prazo: "11d 5h 59min" },
-      { area: "COGAT - SUPORTE", prazo: "11d 5h 52min" },
-      { area: "COGAT - SUPORTE", prazo: "11d 4h 51min" },
-      { area: "COGER - SUPORTE", prazo: "9d 21h 59min" },
-      { area: "COGER - SUPORTE", prazo: "9d 0h 11min" },
-      { area: "COGAT - SUPORTE", prazo: "8d 2h 48min" },
-      { area: "COGER - SUPORTE", prazo: "7d 22h 20min" },
-      { area: "COGAT - SUPORTE", prazo: "7d 4h 30min" },
-      { area: "COGER - SUPORTE", prazo: "4d 4h 40min" },
-      { area: "COGER - SUPORTE", prazo: "3d 23h 52min" },
-      { area: "COARR - OPERAÇÃO", prazo: "3d 3h 6min" },
-      { area: "COGER - SUPORTE", prazo: "2d 22h 27min" },
-      { area: "COGER - SUPORTE", prazo: "1d 4h 49min" },
+      { area: "COARA", prazo: "5h 26min" },
+      { area: "COARA", prazo: "4h 35min" },
+      { area: "COARA", prazo: "2min" },
+      { area: "COARR", prazo: "3d 3h 6min" },
+      { area: "COARR", prazo: "1d 1h 43min" },
+      { area: "COARR", prazo: "3h 23min" },
+      { area: "COARR", prazo: "2h 15min" },
+      { area: "COGAT", prazo: "59d 22h 55min" },
+      { area: "COGAT", prazo: "59d 3h 21min" },
+      { area: "COGAT", prazo: "58d 4h 22min" },
+      { area: "COGAT", prazo: "30d 5h 59min" },
+      { area: "COGAT", prazo: "29d 22h 23min" },
+      { area: "COGAT", prazo: "25d 1h 48min" },
+      { area: "COGAT", prazo: "24d 6h 43min" },
+      { area: "COGAT", prazo: "23d 23h 58min" },
+      { area: "COGAT", prazo: "21d 22h 52min" },
+      { area: "COGAT", prazo: "21d 3h 52min" },
+      { area: "COGAT", prazo: "20d 23h 56min" },
+      { area: "COGAT", prazo: "20d 23h 51min" },
+      { area: "COGAT", prazo: "18d 0h 52min" },
+      { area: "COGAT", prazo: "17d 22h 40min" },
+      { area: "COGAT", prazo: "11d 5h 59min" },
+      { area: "COGAT", prazo: "11d 5h 52min" },
+      { area: "COGAT", prazo: "11d 4h 51min" },
+      { area: "COGAT", prazo: "8d 2h 48min" },
+      { area: "COGAT", prazo: "7d 4h 30min" },
+      { area: "COGAT", prazo: "5h 9min" },
+      { area: "COGER", prazo: "9d 21h 59min" },
+      { area: "COGER", prazo: "9d 0h 11min" },
+      { area: "COGER", prazo: "7d 22h 20min" },
+      { area: "COGER", prazo: "4d 4h 40min" },
+      { area: "COGER", prazo: "3d 23h 52min" },
+      { area: "COGER", prazo: "2d 22h 27min" },
+      { area: "COGER", prazo: "1d 4h 49min" },
+      { area: "COGER", prazo: "22h 37min" },
+      { area: "COGER", prazo: "22h 33min" },
       { area: "DIASA", prazo: "1d 3h 16min" },
-      { area: "SEGER - SUPORTE", prazo: "1d 1h 49min" },
-      { area: "SEGER - SUPORTE", prazo: "1d 1h 46min" },
-      { area: "COARR - OPERAÇÃO", prazo: "1d 1h 43min" },
-      { area: "SEGER - SUPORTE", prazo: "23h 39min" },
-      { area: "COGER - SUPORTE", prazo: "22h 37min" },
-      { area: "COGER - SUPORTE", prazo: "22h 33min" },
-      { area: "COARA - SUPORTE", prazo: "5h 26min" },
-      { area: "COGAT - SUPORTE", prazo: "5h 9min" },
-      { area: "COARA - SUPORTE", prazo: "4h 35min" },
-      { area: "COARR - OPERAÇÃO", prazo: "3h 23min" },
-      { area: "COARR - OPERAÇÃO", prazo: "2h 15min" },
-      { area: "COARA - SUPORTE", prazo: "2min" }
+      { area: "GECOF", prazo: "49d 22h 20min" },
+      { area: "GECOF", prazo: "22d 4h 25min" },
+      { area: "GEFAC", prazo: "57d 6h 22min" },
+      { area: "SEGER", prazo: "1d 1h 49min" },
+      { area: "SEGER", prazo: "1d 1h 46min" },
+      { area: "SEGER", prazo: "23h 39min" }
     ];
 
     let processedRecords = [];
