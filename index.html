@@ -391,7 +391,7 @@
 
       <div class="file-status">
         <span class="status-dot"></span>
-        <span id="fileStatusText">Base carregada: <strong>27 A 4.xlsx</strong> (264 demandas consolidadas)</span>
+        <span id="fileStatusText">Base carregada: <strong>27 A 4....xlsx</strong> (268 demandas consolidadas)</span>
       </div>
     </section>
 
@@ -403,7 +403,7 @@
       <div class="instructions-grid">
         <div class="instruction-item">
           <strong>1. Importar Arquivo Excel (.xlsx)</strong>
-          Clique em <em>"Importar Planilha (.xlsx)"</em> e selecione o arquivo (ex.: <code>27 A 4.xlsx</code>). O painel lê a aba correspondente (ou a primeira aba) e normaliza espaços, acentos e variações de grafia automaticamente.
+          Clique em <em>"Importar Planilha (.xlsx)"</em> e selecione o arquivo (ex.: <code>27 A 4....xlsx</code>). O painel lê a aba correspondente (ou a primeira aba) e normaliza espaços, acentos e variações de grafia automaticamente.
         </div>
         <div class="instruction-item">
           <strong>2. Visualizar Indicadores e Gráficos</strong>
@@ -535,7 +535,7 @@
       Chart.register(ChartDataLabels);
     }
 
-    // Base atualizada: "27 A 4.xlsx" — 264 demandas (coluna A-C)
+    // Base atualizada: "27 A 4....xlsx" — 268 demandas (coluna A-C)
     const DEFAULT_RAW_ROWS = [
       {"a":"COARA","s":"RECLAMAÇÃO NEGATIVA DE EXAME","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"SOLICITAÇÃO DE EXTRAT0","p":"Dentro do prazo","t":null},
@@ -819,10 +819,14 @@
       {"a":"COGAT","s":"REEMBOLSO DE DESPESA MÉDICA","p":"Dentro do prazo","t":null},
       {"a":"COARR","s":"COPARTICIPAÇÃO IPASGO SAÚDE","p":"Dentro do prazo","t":null},
       {"a":"COARA","s":"AUDITORIA AUTORIZATIVA","p":"Dentro do prazo","t":null},
-      {"a":"COGER","s":"COBRANÇA INDEVIDA DO PRESTADOR","p":"Dentro do prazo","t":null}
+      {"a":"COGER","s":"COBRANÇA INDEVIDA DO PRESTADOR","p":"Dentro do prazo","t":null},
+      {"a":"COARR","s":"SOLICITAÇÃO DE DESBLOQUEIO","p":"Dentro do prazo","t":null},
+      {"a":"COARR","s":"SOLICITAÇÃO BAIXA DE BOLETOS","p":"Dentro do prazo","t":null},
+      {"a":"COGAT, GEFAC","s":"RECLAMAÇÃO ATRASOS","p":"Dentro do prazo","t":null},
+      {"a":"COARR","s":"RECLAMAÇÃO DE COBRANÇAS","p":"Dentro do prazo","t":null}
     ];
 
-    // Dados de atrasos: "27 A 4.xlsx" — 43 registros (coluna F-G)
+    // Dados de atrasos: "27 A 4....xlsx" — 43 registros (coluna F-G)
     const ATRASOS_DATA = [
       { area: "COGAT - SUPORTE", prazo: "59d 22h 55min" },
       { area: "COGAT - SUPORTE", prazo: "59d 3h 21min" },
